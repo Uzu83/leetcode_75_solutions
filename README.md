@@ -1,0 +1,2 @@
+# leetcode_75_solutions
+LeetCodeのPython問題解答集
